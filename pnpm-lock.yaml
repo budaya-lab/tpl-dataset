@@ -9,8 +9,8 @@ importers:
   .:
     devDependencies:
       '@penjaga/validator':
-        specifier: https://github.com/budaya-lab/penjaga/releases/download/v3.5.0/penjaga-validator-3.5.0.tgz
-        version: https://github.com/budaya-lab/penjaga/releases/download/v3.5.0/penjaga-validator-3.5.0.tgz
+        specifier: https://github.com/budaya-lab/penjaga/releases/download/v3.8.0/penjaga-validator-3.8.0.tgz
+        version: https://github.com/budaya-lab/penjaga/releases/download/v3.8.0/penjaga-validator-3.8.0.tgz
       '@types/node':
         specifier: 24.19.2
         version: 24.19.2
@@ -20,9 +20,9 @@ importers:
 
 packages:
 
-  '@penjaga/validator@https://github.com/budaya-lab/penjaga/releases/download/v3.5.0/penjaga-validator-3.5.0.tgz':
-    resolution: {integrity: sha512-trFKpgIRTUl0HAYIny0nfPd1iIlZZVABB4oKxJV+1bKpGtKAAPcJCXBTHvEsrd00LzXILmbjlI77T+GyG/pQqg==, tarball: https://github.com/budaya-lab/penjaga/releases/download/v3.5.0/penjaga-validator-3.5.0.tgz}
-    version: 3.5.0
+  '@penjaga/validator@https://github.com/budaya-lab/penjaga/releases/download/v3.8.0/penjaga-validator-3.8.0.tgz':
+    resolution: {integrity: sha512-fy0qsFwqIO24x2xN7HHGx5AlCy/fSBq/ndWDmcESawtkNFLcGRq6rH02Dda9m/PatbRcyB0iGQ6yfXAAueRXaw==, tarball: https://github.com/budaya-lab/penjaga/releases/download/v3.8.0/penjaga-validator-3.8.0.tgz}
+    version: 3.8.0
     engines: {node: '>=24'}
     hasBin: true
 
@@ -159,7 +159,7 @@ packages:
 
 snapshots:
 
-  '@penjaga/validator@https://github.com/budaya-lab/penjaga/releases/download/v3.5.0/penjaga-validator-3.5.0.tgz': {}
+  '@penjaga/validator@https://github.com/budaya-lab/penjaga/releases/download/v3.8.0/penjaga-validator-3.8.0.tgz': {}
 
   '@types/node@24.19.2':
     dependencies:
